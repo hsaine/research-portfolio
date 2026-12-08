@@ -3,7 +3,7 @@
 // Pour ouvrir apercu.html par double-clic ou utiliser d'autres noms,
 // renseigner les chemins entre guillemets ci-dessous. Une URL HTTPS convient aussi.
 window.portfolioProfile = {
-  portrait: "", // Ex. "./images/portrait.jpg"
+  portrait: "./images/prefere.jpeg",
   cvEn: "",     // Ex. "./cv/CV-Ayoub-Hsaine-EN.pdf"
   cvFr: "",     // Ex. "./cv/CV-Ayoub-Hsaine-FR.pdf"
 
