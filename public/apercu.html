@@ -60,11 +60,19 @@
         </div>
 
         <figure class="perception">
-          <img class="chair" src="./images/perception-chair.webp" width="823" height="737" fetchpriority="high"
-               alt="One orange chair shown as a solid object, a line drawing and a 3D point cloud.">
-          <figcaption>
-            <span>Image</span><i aria-hidden="true">/</i><span>Edges</span><i aria-hidden="true">/</i><span>Point cloud</span>
-          </figcaption>
+          <link rel="stylesheet" href="./styles/drone-localization.css">
+          <div class="drone-scene">
+            <video id="drone-localization-film" width="960" height="850" loop muted playsinline
+                   controls preload="none" poster="./media/drone-localization.webp"
+                   aria-label="A drone moves around a table and chair in a fixed 3D map. Its camera view highlights the same table edge.">
+              <source src="./media/drone-localization.mp4" type="video/mp4">
+              <a href="./media/drone-localization.mp4">View the drone animation</a>
+            </video>
+            <button type="button" class="motion-toggle" id="drone-localization-toggle"
+                    aria-controls="drone-localization-film" aria-label="Play animation" hidden>Play</button>
+          </div>
+          <figcaption>Localizing a drone in a 3D map</figcaption>
+          <script defer src="./scripts/drone-localization.js"></script>
         </figure>
       </section>
     </main>

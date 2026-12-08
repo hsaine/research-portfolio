@@ -1,0 +1,47 @@
+.drone-scene {
+  position: relative;
+}
+
+.drone-scene video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 960 / 850;
+  background: #b2b2fc;
+}
+
+.drone-scene .motion-toggle {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.45rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4em;
+  min-height: 36px;
+  padding: 0.25em 0.75em;
+  border: 1px solid #6c63aa;
+  border-radius: 2rem;
+  background: #c3c0ff;
+  color: #201752;
+  font: 600 0.75rem/1.2 "DM Sans", sans-serif;
+  cursor: pointer;
+}
+
+.drone-scene .motion-toggle[hidden] { display: none; }
+.drone-scene .motion-toggle:focus-visible { outline: 2px solid #24176b; outline-offset: 3px; }
+.drone-scene .motion-toggle:hover { background: #ffd1b6; }
+.drone-scene .motion-toggle::before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-block: 4px solid transparent;
+  border-left: 7px solid currentColor;
+}
+.drone-scene .motion-toggle[data-playing]::before {
+  width: 3px;
+  height: 9px;
+  border: 0;
+  border-inline: 2px solid currentColor;
+  box-sizing: content-box;
+}
