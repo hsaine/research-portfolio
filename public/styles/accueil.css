@@ -140,3 +140,9 @@ figcaption i { opacity: .63; }
   .cv-link { padding-inline: .82em; gap: .45em; }
   h1 { font-size: 4.05rem; }
 }
+
+.portrait {
+  flex-basis: clamp(80px, 12vw, 165px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
