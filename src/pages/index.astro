@@ -1,0 +1,31 @@
+---
+import { existsSync } from "node:fs";
+import { readFile } from "node:fs/promises";
+import { resolve } from "node:path";
+
+// L’aperçu hors ligne et le site Astro partagent la même page modifiable.
+const publicDirectory = resolve("public");
+const homepage = await readFile(resolve(publicDirectory, "apercu.html"), "utf8");
+
+const profileFiles = [
+  ["data-portrait", "images/portrait.jpg"],
+  ["data-cv-en", "cv/CV-Ayoub-Hsaine-EN.pdf"],
+  ["data-cv-fr", "cv/CV-Ayoub-Hsaine-FR.pdf"]
+];
+
+const attributes = profileFiles
+  .filter(([, path]) => existsSync(resolve(publicDirectory, path)))
+  .map(([name, path]) => ` ${name}="./${path}"`)
+  .join("");
+
+let documentMarkup = homepage
+  .replace(/^\s*<!doctype html>\s*/i, "")
+  .replace(/<html\b/i, `<html${attributes}`);
+
+if (import.meta.env.DEV) {
+  const viteClient = '<script type="module" src="/@vite/client"></script>';
+  documentMarkup = documentMarkup.replace("</head>", viteClient + "</head>");
+}
+---
+<!doctype html>
+<Fragment set:html={documentMarkup} />

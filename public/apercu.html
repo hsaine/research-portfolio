@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b2b2fc">
+  <meta name="description" content="Ayoub Hsaine, robotics engineer and PhD researcher in computer vision at Université de Picardie Jules Verne, Amiens, France.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles/accueil.css">
+  <script defer src="./profil.js"></script>
+  <script defer src="./scripts/accueil.js"></script>
+  <title>Ayoub Hsaine · Robotics &amp; Computer Vision</title>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="masthead">
+      <a class="monogram" href="#top" aria-label="Ayoub Hsaine — Home">AH</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="sections">
+        Menu <span class="menu-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="navigation" id="sections" aria-label="Main navigation">
+        <!-- Les cinq rubriques seront reliées à leurs pages dans une future version. -->
+        <ul>
+          <li><span aria-disabled="true" title="Section in preparation">Research</span></li>
+          <li><span aria-disabled="true" title="Section in preparation">Publications</span></li>
+          <li><span aria-disabled="true" title="Section in preparation">Teaching</span></li>
+          <li><span aria-disabled="true" title="Section in preparation">Activities &amp; Training</span></li>
+          <li><span aria-disabled="true" title="Section in preparation">Contact</span></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="name">
+        <div class="intro">
+          <div class="identity">
+            <!-- Emplacement volontairement vide. Le portrait se règle dans profil.js ou via Astro. -->
+            <div class="portrait" id="portrait" aria-hidden="true"></div>
+            <h1 id="name">Ayoub<br>Hsaine<span class="accent-rule" aria-hidden="true"></span></h1>
+          </div>
+          <p class="role">Robotics Engineer &amp; PhD Researcher</p>
+          <p class="affiliation">Université de Picardie Jules Verne <span aria-hidden="true">/</span> Amiens, France</p>
+          <!-- Modifie ta courte biographie en anglais ici. -->
+          <p class="bio">I build computer vision systems for robots. My PhD explores how a drone can use an event camera to estimate its position and orientation in a 3D map.</p>
+          <div class="downloads" aria-label="Download a CV">
+            <a class="cv-link cv-en" id="cv-en" role="link" aria-disabled="true" title="PDF coming soon">CV in English <span class="arrow" aria-hidden="true">↓</span></a>
+            <a class="cv-link cv-fr" id="cv-fr" role="link" lang="fr" aria-disabled="true" title="PDF à venir">CV en français <span class="arrow" aria-hidden="true">↓</span></a>
+          </div>
+          <a class="archive" id="engineering" href="https://hsaine.github.io/" target="_blank" rel="noopener">
+            Engineering portfolio <span class="archive-year">· 2019–2024</span><span class="external" aria-hidden="true"></span>
+          </a>
+        </div>
+
+        <figure class="perception">
+          <img class="chair" src="./images/perception-chair.webp" width="823" height="737" fetchpriority="high"
+               alt="One orange chair shown as a solid object, a line drawing and a 3D point cloud.">
+          <figcaption>
+            <span>Image</span><i aria-hidden="true">/</i><span>Edges</span><i aria-hidden="true">/</i><span>Point cloud</span>
+          </figcaption>
+        </figure>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
