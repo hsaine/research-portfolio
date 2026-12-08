@@ -145,4 +145,6 @@ figcaption i { opacity: .63; }
   flex-basis: clamp(80px, 12vw, 165px);
   aspect-ratio: 1;
   border-radius: 50%;
+  background: transparent;
+  border: none;
 }
