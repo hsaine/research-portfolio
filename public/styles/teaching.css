@@ -136,3 +136,52 @@
       .hours dt, .hours dd { display: inline; }
       .hours dd { margin-left: 12px; }
     }
+
+/* BEGIN teaching-compact-layout:v1 */
+/* Compact course rows; original theme and navigation remain in the base CSS. */
+[data-teaching-layout="compact-v1"] .teaching-intro { padding-top: 40px; padding-bottom: 36px; }
+[data-teaching-layout="compact-v1"] .year-group,
+[data-teaching-layout="compact-v1"] .year-group.previous { padding-top: 25px; padding-bottom: 28px; gap: clamp(24px, 3.2vw, 54px); }
+[data-teaching-layout="compact-v1"] .year-heading { flex-basis: 200px; padding-top: 2px; }
+[data-teaching-layout="compact-v1"] .year-number { margin-bottom: 12px; }
+[data-teaching-layout="compact-v1"] .year-heading h2 { margin-bottom: 14px; }
+[data-teaching-layout="compact-v1"] .year-role { margin-bottom: 12px; }
+[data-teaching-layout="compact-v1"] .year-hours { margin-top: 15px; }
+[data-teaching-layout="compact-v1"] .course { padding: 2px 0 17px; }
+[data-teaching-layout="compact-v1"] .course + .course { padding-top: 17px; }
+[data-teaching-layout="compact-v1"] .course:last-child { padding-bottom: 0; }
+[data-teaching-layout="compact-v1"] .course-compact-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; min-width: 0; margin-bottom: 7px; }
+[data-teaching-layout="compact-v1"] .course-compact-line h3 { flex: 0 0 auto; max-width: 100%; min-width: 0; margin: 0; padding: 0; font-size: 18px; font-size: clamp(1.05rem, 1.48vw, 1.35rem); line-height: 1.3; overflow-wrap: normal; }
+[data-teaching-layout="compact-v1"] .course-compact-line .level { display: inline-flex; position: static; flex: 0 0 auto; min-width: 32px; min-height: 24px; padding: 2px 7px; margin: 0; font-size: 11px; line-height: 1.45; }
+[data-teaching-layout="compact-v1"] .course-compact-line .hours { display: inline-flex; flex: 0 0 auto; flex-wrap: wrap; align-items: baseline; width: auto; max-width: 100%; margin: 0; background: transparent; border-radius: 0; overflow: visible; gap: 5px 11px; }
+[data-teaching-layout="compact-v1"] .course-compact-line .hours-item { display: inline-flex; flex: 0 0 auto; flex-direction: row; align-items: baseline; gap: 5px; padding: 0; border: 0; background: transparent; white-space: nowrap; }
+[data-teaching-layout="compact-v1"] .course-compact-line .hours dt { display: inline; font-size: 12px; line-height: 1.5; }
+[data-teaching-layout="compact-v1"] .course-compact-line .hours dd { display: inline; margin: 0; font-size: 13px; line-height: 1.5; }
+[data-teaching-layout="compact-v1"] .course-compact-line .hours-total dt { font-weight: 650; color: var(--ink); }
+[data-teaching-layout="compact-v1"] .course-description { max-width: 100%; margin: 0; font-size: 14px; line-height: 1.6; }
+@media (max-width: 1000px) {
+  [data-teaching-layout="compact-v1"] .year-heading { flex-basis: 170px; }
+}
+@media (max-width: 860px) {
+  [data-teaching-layout="compact-v1"] .teaching-intro { gap: 21px; padding-top: 30px; padding-bottom: 28px; }
+  [data-teaching-layout="compact-v1"] .year-group { gap: 22px; }
+}
+@media (max-width: 650px) {
+  [data-teaching-layout="compact-v1"] .year-group,
+  [data-teaching-layout="compact-v1"] .year-group.previous { padding-top: 22px; padding-bottom: 25px; }
+  [data-teaching-layout="compact-v1"] .year-heading { margin-bottom: 20px; }
+  [data-teaching-layout="compact-v1"] .year-heading h2 { margin-bottom: 12px; }
+  [data-teaching-layout="compact-v1"] .course-compact-line { gap: 7px 10px; }
+  [data-teaching-layout="compact-v1"] .course-compact-line h3 { font-size: 1.12rem; }
+  [data-teaching-layout="compact-v1"] .course-description { font-size: 14px; }
+}
+@media print {
+  [data-teaching-layout="compact-v1"] .teaching-intro { padding-top: 32px; padding-bottom: 28px; }
+  [data-teaching-layout="compact-v1"] .year-group { gap: 28px; }
+  [data-teaching-layout="compact-v1"] .course-compact-line h3 { font-size: 18px; padding: 0; }
+  [data-teaching-layout="compact-v1"] .course-compact-line .level { position: static; display: inline-flex; }
+  [data-teaching-layout="compact-v1"] .course-compact-line .hours { display: inline-flex; }
+  [data-teaching-layout="compact-v1"] .course-compact-line .hours-item { display: inline-flex; }
+  [data-teaching-layout="compact-v1"] .course-compact-line .hours dd { margin: 0; }
+}
+/* END teaching-compact-layout:v1 */
