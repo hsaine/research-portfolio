@@ -1,0 +1,138 @@
+@font-face { font-family: "DM Sans"; src: url("../fonts/dm-sans.woff2") format("woff2"); font-style: normal; font-weight: 100 1000; font-display: swap; }
+    :root {
+      color-scheme: light;
+      --paper: #b2b2fc;
+      --ink: #100d39;
+      --indigo: #291775;
+      --muted: #39335e;
+      --peach: #ffc098;
+      --coral: #e25d43;
+      --line: rgba(25, 20, 70, .29);
+      --edge: clamp(22px, 4.3vw, 78px);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: "DM Sans", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+    a, button { font: inherit; color: inherit; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 5px; }
+    .page { width: min(100%, 1720px); margin: 0 auto; padding: 0 var(--edge); }
+    .skip { position: absolute; z-index: 4; left: 1rem; top: -8rem; padding: .8rem 1rem; background: var(--peach); }
+    .skip:focus { top: 1rem; }
+    .masthead { display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 82px; border-bottom: 1px solid var(--ink); position: relative; z-index: 2; }
+    .monogram { display: inline-flex; align-items: center; min-height: 48px; font-size: 43px; font-weight: 750; line-height: 1; letter-spacing: -.085em; text-decoration: none; }
+    .navigation ul { display: flex; gap: clamp(18px, 2.4vw, 44px); align-items: center; list-style: none; padding: 0; margin: 0; }
+    .navigation { flex: 0 0 auto; }
+    .navigation li { font-size: 14px; font-weight: 600; letter-spacing: -.02em; white-space: nowrap; flex: 0 0 auto; }
+    .navigation a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; text-underline-offset: .4em; text-decoration-thickness: 2px; }
+    .navigation a:hover, .navigation a[aria-current="page"] { text-decoration-line: underline; }
+    .navigation [aria-disabled] { color: #36315c; cursor: default; }
+    .menu-toggle { display: none; }
+    .teaching-intro { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; padding: 57px 0 52px; }
+    .intro-heading { flex: 1 1 50%; min-width: 0; }
+    .eyebrow { margin: 0 0 15px; font-size: 11px; letter-spacing: .16em; font-weight: 650; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(4.4rem, 8.8vw, 9.2rem); line-height: 1; font-weight: 720; letter-spacing: -.075em; }
+    .accent { display: block; width: 72px; height: 4px; background: var(--coral); margin-top: 21px; }
+    .intro-copy { flex: 0 1 430px; margin: 0 0 2px; font-size: clamp(1.05rem, 1.48vw, 1.38rem); line-height: 1.55; letter-spacing: -.025em; }
+    .intro-copy p { margin: 0; }
+    .scope { margin-top: 18px !important; color: var(--muted); font-size: 12px; font-weight: 550; letter-spacing: .01em; }
+    .year-group { display: flex; gap: clamp(30px, 4.6vw, 78px); align-items: flex-start; border-top: 1px solid var(--line); padding: 34px 0 40px; }
+    .year-heading { flex: 0 0 222px; padding-top: 4px; }
+    .year-number { display: inline-block; font-size: 11px; font-weight: 650; letter-spacing: .15em; margin: 0 0 17px; color: var(--muted); }
+    .year-heading h2 { font-size: 28px; letter-spacing: -.055em; line-height: 1.17; font-weight: 650; margin: 0 0 19px; }
+    .year-role { margin: -5px 0 17px; font-size: 13px; font-weight: 550; line-height: 1.5; }
+    .year-hours { margin: 22px 0 0; color: var(--muted); font-size: 11px; line-height: 1.5; }
+    .year-hours strong { display: block; font-size: 20px; font-weight: 650; color: var(--ink); margin-top: 3px; letter-spacing: -.035em; }
+    .current-label { display: inline-flex; align-items: center; gap: 8px; padding: 7px 10px; background: var(--peach); border-radius: 5px; font-size: 11px; font-weight: 650; }
+    .current-label::before { content: ""; width: 5px; height: 5px; background: var(--ink); border-radius: 50%; }
+    .year-caption { max-width: 22ch; font-size: 12px; line-height: 1.65; color: var(--muted); margin: 0; }
+    .courses { flex: 1 1 0; min-width: 0; }
+    .course { padding: 3px 0 26px; break-inside: avoid; }
+    .course + .course { border-top: 1px solid var(--line); padding-top: 25px; }
+    .course:last-child { padding-bottom: 0; }
+    .course-title { display: flex; align-items: flex-start; gap: 18px; justify-content: space-between; }
+    .course h3 { margin: 0; flex: 1 1 0; min-width: 0; font-size: clamp(1.21rem, 1.85vw, 1.65rem); line-height: 1.22; letter-spacing: -.04em; font-weight: 650; }
+    .level { display: inline-flex; justify-content: center; align-items: center; min-width: 42px; min-height: 29px; padding: 4px 10px; border: 1px solid rgba(16, 13, 57, .33); border-radius: 5px; font-size: 12px; font-weight: 650; flex: 0 0 auto; margin-top: 0; }
+    .format { display: flex; align-items: center; gap: 7px; color: var(--indigo); font-size: 11px; font-weight: 650; letter-spacing: .01em; margin: 10px 0 12px; }
+    .format svg { width: 14px; height: 14px; flex: 0 0 14px; }
+    .course-description { font-size: 15px; line-height: 1.65; color: var(--muted); margin: 0; max-width: 77ch; }
+    .course-description strong { font-weight: 650; color: var(--ink); }
+    .hours { display: inline-flex; flex-wrap: wrap; align-items: stretch; margin: 18px 0 0; background: rgba(255,255,255,.19); border-radius: 6px; overflow: hidden; }
+    .hours-item { display: inline-flex; align-items: baseline; gap: 13px; padding: 10px 14px; }
+    .hours-item + .hours-item { border-left: 1px solid rgba(25,20,70,.15); }
+    .hours dt { color: var(--muted); font-size: 12px; }
+    .hours dd { font-size: 14px; font-weight: 650; margin: 0; color: var(--ink); white-space: nowrap; }
+    .hours .hours-total { background: rgba(255,192,152,.52); }
+    .year-group.previous { padding-top: 34px; padding-bottom: 42px; }
+    .previous .course { padding-bottom: 22px; }
+    .previous .course + .course { padding-top: 22px; }
+    .previous .course:last-child { padding-bottom: 0; }
+    .previous .format { margin-bottom: 10px; }
+    .previous .hours { margin-top: 13px; }
+    .teaching-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px 28px; border-top: 1px solid var(--line); padding: 22px 0 28px; font-size: 12px; line-height: 1.6; }
+    .teaching-footer p { margin: 0; color: var(--muted); }
+    .teaching-footer a { display: inline-flex; min-height: 32px; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; white-space: nowrap; flex: 0 0 auto; }
+    .teaching-footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    @media (max-width: 1000px) {
+      .year-heading { flex-basis: 185px; }
+      .year-group { gap: 30px; }
+      .intro-copy { flex-basis: 360px; }
+      .year-heading h2 { font-size: 25px; }
+    }
+    @media (max-width: 860px) {
+      .masthead { min-height: 70px; }
+      .monogram { font-size: 35px; }
+      .menu-toggle { display: inline-flex; align-items: center; gap: 11px; min-height: 44px; padding: 6px 0 6px 12px; border: 0; background: transparent; font-weight: 600; cursor: pointer; }
+      .menu-bars { display: inline-block; width: 20px; height: 9px; border-block: 1.5px solid currentColor; }
+      .navigation { display: none; position: absolute; top: 100%; inset-inline: 0; background: var(--paper); border-block: 1px solid var(--ink); padding: 12px 0; }
+      .navigation.is-open { display: block; }
+      .navigation ul { flex-direction: column; align-items: stretch; gap: 0; }
+      .navigation li a, .navigation li span { display: flex; align-items: center; min-height: 44px; padding: 8px 4px; font-size: 1rem; }
+      .teaching-intro { flex-direction: column; align-items: flex-start; gap: 26px; padding-top: 39px; padding-bottom: 36px; }
+      .intro-heading, .intro-copy { flex: 0 1 auto; }
+      .intro-copy { max-width: 50ch; font-size: 1.05rem; }
+      .year-heading { flex-basis: 170px; }
+      .year-group { gap: 24px; }
+    }
+    @media (max-width: 650px) {
+      .year-group { display: block; padding: 28px 0 32px; }
+      .year-heading { padding-top: 0; margin-bottom: 28px; }
+      .year-heading h2 { font-size: 1.6rem; margin-bottom: 12px; }
+      .year-heading h2 br { display: none; }
+      .year-number { margin-bottom: 10px; }
+      .year-caption { max-width: 100%; }
+      .course h3 { font-size: 1.3rem; }
+      .course-title { gap: 12px; }
+      .course-description { font-size: .9rem; }
+      .hours { display: flex; width: 100%; }
+      .hours-item { flex: 1 1 0; flex-direction: column; gap: 5px; padding: 10px 12px; }
+      .previous .hours { display: inline-flex; width: auto; }
+      .previous .hours-item { flex-direction: row; gap: 14px; }
+      .previous .course:last-child { padding-bottom: 0; }
+      .teaching-footer { align-items: flex-start; flex-direction: column; gap: 10px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      .skip, .menu-toggle { display: none; }
+      .masthead { height: 82px; display: block; }
+      .monogram { position: absolute; top: 17px; left: 0; }
+      .navigation { position: absolute; right: 0; top: 19px; }
+      .navigation ul { display: block; white-space: nowrap; }
+      .navigation li { display: inline-block; margin-left: 28px; }
+      .navigation a { display: inline-block; min-height: 0; padding-block: 12px; }
+      .page { width: 100%; padding: 0 60px; }
+      h1 { font-size: 112px; }
+      .navigation ul { gap: 31px; }
+      .teaching-intro { padding-top: 57px; padding-bottom: 52px; }
+      .intro-copy { font-size: 20px; }
+      .year-group { gap: 58px; }
+      .course h3 { font-size: 24px; }
+      .course-title { display: block; position: relative; }
+      .course h3 { padding-right: 60px; }
+      .level { display: block; position: absolute; top: 0; right: 0; text-align: center; }
+      .current-label { display: inline-block; }
+      .current-label::before { display: inline-block; margin-right: 7px; vertical-align: middle; }
+      .hours { display: table; }
+      .hours-item { display: table-cell; }
+      .hours dt, .hours dd { display: inline; }
+      .hours dd { margin-left: 12px; }
+    }
