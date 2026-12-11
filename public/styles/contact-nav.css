@@ -1,0 +1,21 @@
+/* Navigation partagée : liens actifs de l’accueil et de la page Contact. */
+.navigation a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+  text-underline-offset: .4em;
+  text-decoration-thickness: 2px;
+}
+.navigation a:hover,
+.navigation a[aria-current="page"] {
+  text-decoration-line: underline;
+}
+@media (max-width: 860px) {
+  .navigation li a {
+    display: flex;
+    padding: 8px 4px;
+    min-height: 44px;
+    font-size: 1rem;
+  }
+}
