@@ -8,6 +8,9 @@
   <title>Activities &amp; Training · Ayoub Hsaine</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./styles/activities.css">
+<!-- graz-visit:style:start -->
+<link rel="stylesheet" href="./styles/graz-gallery.css">
+<!-- graz-visit:style:end -->
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -95,6 +98,24 @@
               <h4>Regional Days on Drones and Autonomous Vehicles</h4>
               <p class="event-description">Participation in regional scientific exchanges on drones and autonomous vehicles.</p>
             </article>
+<!-- graz-visit:activity:start -->
+<article class="event" id="graz-visit">
+              <div class="event-meta"><span class="tag">Research visit</span><p><time datetime="2025-04-07">7</time>–<time datetime="2025-04-12">12 April 2025</time> · Graz, Austria</p></div>
+              <h4>Research visit &amp; experimental data collection</h4>
+              <p class="event-description">Collected experimental data with the EVELOC partner team during a research visit to Graz, Austria.</p>
+              <details class="graz-gallery" id="graz-photos">
+                <summary>View photos <span class="graz-gallery-count">· 6 photos</span></summary>
+                <div class="graz-gallery-grid">
+                  <a class="graz-gallery-photo" href="./images/graz/20250409_180740.jpg" data-graz-photo><img src="./images/graz/20250409_180740.jpg" alt="Photo 1 from the research visit to Graz, April 2025" loading="lazy" decoding="async"></a>
+                  <a class="graz-gallery-photo" href="./images/graz/20250409_181041.jpg" data-graz-photo><img src="./images/graz/20250409_181041.jpg" alt="Photo 2 from the research visit to Graz, April 2025" loading="lazy" decoding="async"></a>
+                  <a class="graz-gallery-photo" href="./images/graz/20250409_181644.jpg" data-graz-photo><img src="./images/graz/20250409_181644.jpg" alt="Photo 3 from the research visit to Graz, April 2025" loading="lazy" decoding="async"></a>
+                  <a class="graz-gallery-photo" href="./images/graz/20250410_195720.jpg" data-graz-photo><img src="./images/graz/20250410_195720.jpg" alt="Photo 4 from the research visit to Graz, April 2025" loading="lazy" decoding="async"></a>
+                  <a class="graz-gallery-photo" href="./images/graz/20250411_153123.jpg" data-graz-photo><img src="./images/graz/20250411_153123.jpg" alt="Photo 5 from the research visit to Graz, April 2025" loading="lazy" decoding="async"></a>
+                  <a class="graz-gallery-photo" href="./images/graz/20250411_154821.jpg" data-graz-photo><img src="./images/graz/20250411_154821.jpg" alt="Photo 6 from the research visit to Graz, April 2025" loading="lazy" decoding="async"></a>
+                </div>
+              </details>
+            </article>
+<!-- graz-visit:activity:end -->
           </div>
         </section>
 
@@ -139,5 +160,25 @@
     <footer class="footer"><p>Ayoub Hsaine · Robotics &amp; Computer Vision</p><div class="footer-links"><a href="./research.html">Explore my research</a><a href="./contact.html">Get in touch</a></div></footer>
   </div>
   <script src="./scripts/activities.js" defer></script>
+<!-- graz-visit:dialog:start -->
+<dialog id="graz-lightbox" aria-labelledby="graz-lightbox-title">
+    <div class="graz-lightbox-header">
+      <h2 id="graz-lightbox-title">Graz research visit</h2>
+      <button class="graz-lightbox-close" type="button" data-graz-close autofocus>Close <span aria-hidden="true">×</span></button>
+    </div>
+    <figure class="graz-lightbox-figure">
+      <img class="graz-lightbox-image" alt="">
+    </figure>
+    <div class="graz-lightbox-footer">
+      <div class="graz-lightbox-navigation">
+        <button type="button" data-graz-previous aria-label="Previous photo"><span aria-hidden="true">←</span> Previous</button>
+        <p class="graz-lightbox-counter" aria-live="polite" aria-atomic="true"></p>
+        <button type="button" data-graz-next aria-label="Next photo">Next <span aria-hidden="true">→</span></button>
+      </div>
+      <a class="graz-lightbox-original" href="./images/graz/20250409_180740.jpg">Open original image</a>
+    </div>
+  </dialog>
+<script src="./scripts/graz-gallery.js" defer></script>
+<!-- graz-visit:dialog:end -->
 </body>
 </html>
